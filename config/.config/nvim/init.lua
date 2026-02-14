@@ -59,11 +59,11 @@ vim.opt.expandtab = true -- Convert tabs to spaces
 vim.opt.shiftwidth = 4 -- Number of spaces for auto-indent
 vim.opt.tabstop = 4 -- Number of spaces a <Tab> counts for
 vim.opt.softtabstop = 4 -- Number of spaces <Tab> inserts in insert mode
--- Hide the status bar
-vim.opt.laststatus = 0
 
 -- Hide the "10,20" ruler position (if it still shows up)
 vim.opt.ruler = false
 
 -- Hide the command line until you actually type a command (Requires Neovim 0.8+)
 vim.opt.cmdheight = 0
+
+

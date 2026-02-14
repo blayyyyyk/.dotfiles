@@ -25,6 +25,11 @@
       "ctrl-2": ["workspace::SendKeystrokes", "ctrl-t up enter enter ctrl-3"],
       // "j k": ["workspace::SendKeystrokes", "escape"]
     }
+  },
+  {
+      "bindings": {
+          
+      }
   }
   
 ]

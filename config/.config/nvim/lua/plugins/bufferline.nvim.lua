@@ -3,7 +3,10 @@ return {
 	version = "*",
 	dependencies = "nvim-tree/nvim-web-devicons",
 	config = function()
-		local bufferline = require("bufferline")
+        local bufferline = require("bufferline")
+        vim.api.nvim_set_hl(0, 'TabLine', { link = 'NormalNC' })
+		vim.api.nvim_set_hl(0, 'TabLineFill', { link = 'NormalNC' })
+		
 		bufferline.setup({
 			options = {
 				mode = "buffers",

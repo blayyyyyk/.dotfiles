@@ -5,7 +5,9 @@ return {
   dependencies = {
     "nvim-tree/nvim-web-devicons",
   },
-  config = function()
+    config = function()
+        vim.api.nvim_set_hl(0, 'NvimTreeNormal', { link = 'NormalNC' })
+        
         require("nvim-tree").setup({
             renderer = {
                 indent_markers = {

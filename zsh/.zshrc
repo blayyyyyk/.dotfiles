@@ -1,3 +1,7 @@
+DISABLE_AUTO_TITLE="true"
+function title {
+    echo -ne "\033]0;"$*"\007"
+}
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
 # confirmations, etc.) must go above this block; everything else may go below.
@@ -77,7 +81,7 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git direnv)
+plugins=(git direnv virtualenv themes)
 
 # NOTE: Everything below should always be at the end of this file
 if [ ! -f $ZSH/oh-my-zsh.sh ]; then
@@ -154,4 +158,8 @@ source <(fzf --zsh)
 # export DYLD_FALLBACK_LIBRARY_PATH="/opt/homebrew/lib:$DYLD_FALLBACK_LIBRARY_PATH"
 # export PKG_CONFIG_PATH="/opt/homebrew/lib/pkgconfig:$PKG_CONFIG_PATH"
 export PATH="$PATH:$HOME/.spicetify"
+
+# Change iTerm2 Tab title
+title "Mac Terminal"
+
 
