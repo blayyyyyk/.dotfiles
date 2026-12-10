@@ -2,6 +2,8 @@ DISABLE_AUTO_TITLE="true"
 function title {
     echo -ne "\033]0;"$*"\007"
 }
+
+alias bmoody25='ssh bmoody25@users.cs.umb.edu'
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
 # confirmations, etc.) must go above this block; everything else may go below.
@@ -162,4 +164,19 @@ export PATH="$PATH:$HOME/.spicetify"
 # Change iTerm2 Tab title
 title "Mac Terminal"
 
+export ZPLUG_HOME=$(brew --prefix)/opt/zplug
+source $ZPLUG_HOME/init.zsh
 
+# detect a venv of a project folder and activate it
+activate() {
+    if [ -f ".venv/bin/activate" ]; then
+        source .venv/bin/activate
+    elif [ -f "venv/bin/activate" ]; then
+        source venv/bin/activate
+    else
+        echo "No virtual environment found in this directory."
+    fi
+}
+
+# Added by Antigravity CLI installer
+export PATH="/Users/blakemoody/.local/bin:$PATH"

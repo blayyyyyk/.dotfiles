@@ -7,38 +7,62 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "agent_servers": {
+        "antigravity-acp": {
+            "default_config_options": {
+                "mode": "yolo",
+                "model": "gemini-4-neon"
+            },
+            "type": "registry"
+        },
+        "claude-acp": {
+            "default_config_options": {
+                "effort": "high"
+            },
+            "type": "registry"
+        }
+    },
+    "show_edit_predictions": false,
+    "collaboration_panel": {
+        "dock": "right"
+    },
+    "git_panel": {
+        "dock": "right"
+    },
+    "hover_popover_delay": 300,
+    "show_completions_on_input": true,
     "ui_font_weight": 350.0,
     "ui_font_family": "SF Pro",
     "lsp_document_colors": "inlay",
     "inlay_hints": {
-        "enabled": true
+        "enabled": true,
     },
     "show_whitespaces": "selection",
     "show_signature_help_after_edits": true,
     "auto_signature_help": true,
     "which_key": {
-        "enabled": true
+        "enabled": true,
     },
     "text_rendering_mode": "subpixel",
     "bottom_dock_layout": "contained",
     "zoomed_padding": true,
     "active_pane_modifiers": {
-        "border_size": 0.0
+        "border_size": 0.0,
     },
     "use_system_window_tabs": true,
     "window_decorations": "client",
     "preview_tabs": {
-        "enable_preview_from_file_finder": true
+        "enable_preview_from_file_finder": true,
     },
     "file_finder": {
-        "file_icons": true
+        "file_icons": true,
     },
     "ssh_connections": [
         {
             "host": "users.cs.umb.edu",
             "username": "bmoody25",
             "args": [],
-            "projects": []
+            "projects": [],
         },
         {
             "host": "users.cs.umb.edu",
@@ -46,20 +70,13 @@
             "args": [],
             "projects": [
                 {
-                    "paths": [
-                        "/home/bmoody25"
-                    ]
-                }
-            ]
-        }
+                    "paths": ["/home/bmoody25"],
+                },
+            ],
+        },
     ],
     "base_keymap": "VSCode",
-    "buffer_font_fallbacks": [
-        "Menlo",
-        "Monaco",
-        "Courier New",
-        "monospace"
-    ],
+    "buffer_font_fallbacks": ["Menlo", "Monaco", "Courier New", "monospace"],
     "colorize_brackets": true,
     "extend_comment_on_newline": false,
     "hard_tabs": false,
@@ -67,12 +84,13 @@
         "selections_menu": true,
         "quick_actions": false,
         "breadcrumbs": true,
-        "code_actions": true
+        "code_actions": true,
     },
     "prettier": {
-        "allowed": true
+        "allowed": true,
     },
     "project_panel": {
+        "dock": "right",
         "bold_folder_labels": false,
         "hide_root": false,
         "auto_reveal_entries": true,
@@ -82,87 +100,91 @@
         "indent_size": 15,
         "default_width": 215.0,
         "indent_guides": {
-            "show": "always"
+            "show": "always",
         },
-        "file_icons": true
+        "file_icons": true,
     },
     "load_direnv": "shell_hook",
     "agent": {
+        "flexible": false,
+        "sidebar_side": "right",
+        "dock": "left",
         "default_model": {
-            "provider": "copilot_chat",
-            "model": "gpt-4.1"
+            "enable_thinking": true,
+            "provider": "google",
+            "model": "gemini-3.1-pro-preview",
         },
-        "default_profile": "write"
+        "default_profile": "ask",
     },
     "icon_theme": {
-        "mode": "dark",
+        "mode": "system",
         "light": "Colored Zed Icons Theme Dark",
-        "dark": "Colored Zed Icons Theme Dark"
+        "dark": "Symbols Icon Theme"
     },
     "vim_mode": false,
     "edit_predictions": {
         "mode": "subtle",
         "copilot": {
             "proxy": null,
-            "proxy_no_verify": null
+            "proxy_no_verify": null,
         },
-        "enabled_in_text_threads": false
+        "enabled_in_text_threads": false,
     },
     "ui_font_size": 13.0,
-    "buffer_font_size": 12.0,
+    "buffer_font_size": 13.0,
     "buffer_line_height": "comfortable",
     "theme": {
         "mode": "dark",
         "light": "Nube Light - Sorbet Mint",
-        "dark": "Gruvbox Material Dark"
+        "dark": "Everforest Dark Medium (material)",
     },
     "autosave": {
         "after_delay": {
-            "milliseconds": 1000
-        }
+            "milliseconds": 1000,
+        },
     },
     "terminal": {
         "font_size": 16.0,
         "dock": "bottom",
         "shell": {
             "with_arguments": {
-              "program": "/bin/zsh",
-              "args": ["-c", "tmux new-session -A -s \"$(basename \"$PWD\")\""]
-            }
-        }
+                "program": "/bin/zsh",
+                "args": [],
+            },
+        },
     },
     "buffer_font_family": "JetBrainsMono Nerd Font",
-    "buffer_font_weight": 350.0,
+    "buffer_font_weight": 300.0,
 
     "tab_size": 4,
     "minimap": {
         "show": "always",
         "thumb": "always",
         "thumb_border": "left_open",
-        "current_line_highlight": "line"
+        "current_line_highlight": "line",
     },
     "line_indicator_format": "long",
     "formatter": [
         {
-            "code_action": "source.fixAll.eslint"
+            "code_action": "source.fixAll.eslint",
         },
         {
-            "code_action": "source.removeUnusedImports"
+            "code_action": "source.removeUnusedImports",
         },
-        "prettier"
+        "prettier",
     ],
     "indent_guides": {
         "enabled": true,
         "line_width": 1, // Width of guides in pixels [1-10]
         "active_line_width": 2, // Width of active guide in pixels [1-10]
         "coloring": "fixed", // disabled, fixed, indent_aware
-        "background_coloring": "disabled"
+        "background_coloring": "disabled",
     },
     "tab_bar": {
         "show_pinned_tabs_in_separate_row": true,
         "show": true, // Show/hide the tab bar
         "show_nav_history_buttons": true, // Show/hide history buttons on tab bar
-        "show_tab_bar_buttons": true // Show hide buttons (new, split, zoom)
+        "show_tab_bar_buttons": true, // Show hide buttons (new, split, zoom)
     },
     "tabs": {
         "git_status": true, // Color to show git status
@@ -170,7 +192,7 @@
         "show_close_button": "always", // Close button shown (hover, always, hidden)
         "file_icons": true, // Icon showing file type
         // Show diagnostics in file icon (off, errors, all). Requires file_icons=true
-        "show_diagnostics": "all"
+        "show_diagnostics": "all",
     },
     // Cursor shape for the default editor: bar, block, underline, hollow
     "cursor_shape": "bar",
@@ -182,14 +204,14 @@
         "show_onboarding_banner": false, // Show/hide onboarding banners
         "show_user_picture": true, // Show/hide user avatar
         "show_sign_in": true, // Show/hide sign-in button
-        "show_menus": true // Show/hide menus
+        "show_menus": true, // Show/hide menus
     },
     "gutter": {
         "line_numbers": true, // Show/hide line numbers in the gutter.
         "runnables": true, // Show/hide runnables buttons in the gutter.
         "breakpoints": true, // Show/hide show breakpoints in the gutter.
         "folds": true, // Show/hide show fold buttons in the gutter.
-        "min_line_number_digits": 2 // Reserve space for N digit line numbers.
+        "min_line_number_digits": 2, // Reserve space for N digit line numbers.
     },
     "languages": {
         "Python": {
@@ -197,31 +219,53 @@
             "language_servers": [
                 // Disable basedpyright and enable Ty, and otherwise
                 // use the default configuration.
-                "!pylsp",
-                "pyright",
-                "python-refactoring"
+                "ty"
             ],
             "formatter": {
                 "external": {
-                    "command": "black",
-                    "arguments": ["--stdin-filename", "{buffer_path}", "-"]
-                }
+                    "command": "ruff",
+                    "arguments": [
+                        "check",
+                        "--exit-zero",
+                        "--select",
+                        "I",
+                        "--fix",
+                        "--stdin-filename",
+                        "{buffer_path}",
+                        "-",
+                    ],
+                },
             },
         },
         "C++": {
             "format_on_save": "on",
-            "tab_size": 2
-        }
+            "tab_size": 2,
+        },
     },
     "lsp": {
+        "vtsls": {
+            "settings": {
+                "typescript": {
+                    "updateImportsOnFileMove": {
+                        "enabled": "always"
+                    }
+                },
+                "javascript": {
+                    "updateImportsOnFileMove": {
+                        "enabled": "always"
+                    }
+                }
+            },
+            "enable_lsp_tasks": true
+        },
         "texlab": {
             "settings": {
                 "texlab": {
                     "build": {
-                        "onSave": false
-                    }
-                }
-            }
+                        "onSave": false,
+                    },
+                },
+            },
         },
         "jdtls": {
             "initialization_options": {
@@ -232,33 +276,33 @@
                         "project": {
                             "referencedLibraries": [
                                 "lib/j--.jar",
-                                "lib/javacc.jar"
+                                "lib/javacc.jar",
                             ],
                             "sourcePaths": [
                                 "j--/src",
                                 "j--/simpleops",
                                 "j--/scanning",
-                                "j--/tests"
-                            ]
+                                "j--/tests",
+                            ],
                         },
                         "inlayHints": {
                             "parameterNames": {
-                                "enabled": null
-                            }
+                                "enabled": null,
+                            },
                         },
                         "editor": {
-                            "rulers": [120]
-                        }
-                    }
-                }
-            }
-        }
+                            "rulers": [120],
+                        },
+                    },
+                },
+            },
+        },
     },
     "unstable.ui_density": "comfortable", // remove this if ui breaks
     "format_on_save": "on",
     "outline_panel": {
         "dock": "right",
-        "indent_size": 10
+        "indent_size": 10,
     },
     "current_line_highlight": "gutter",
     "language_models": {
@@ -272,9 +316,9 @@
                     "cache_configuration": {
                         "max_cache_anchors": 10,
                         "min_total_token": 10000,
-                        "should_speculate": false
+                        "should_speculate": false,
                     },
-                    "tool_override": "some-model-that-supports-toolcalling"
+                    "tool_override": "some-model-that-supports-toolcalling",
                 },
                 {
                     "name": "claude-sonnet-4-20250514",
@@ -282,8 +326,8 @@
                     "max_tokens": 200000,
                     "mode": {
                         "type": "thinking",
-                        "budget_tokens": 4096
-                    }
+                        "budget_tokens": 4096,
+                    },
                 },
                 {
                     "name": "claude-opus-4-20250514",
@@ -293,9 +337,9 @@
                     "cache_configuration": {
                         "max_cache_anchors": 10,
                         "min_total_token": 10000,
-                        "should_speculate": false
+                        "should_speculate": false,
                     },
-                    "tool_override": "some-model-that-supports-toolcalling"
+                    "tool_override": "some-model-that-supports-toolcalling",
                 },
                 {
                     "name": "claude-opus-4-20250514",
@@ -303,10 +347,10 @@
                     "max_tokens": 200000,
                     "mode": {
                         "type": "thinking",
-                        "budget_tokens": 4096
-                    }
-                }
-            ]
-        }
-    }
+                        "budget_tokens": 4096,
+                    },
+                },
+            ],
+        },
+    },
 }

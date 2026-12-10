@@ -1,35 +1,37 @@
 // Zed keymap
-//
+
 // For information on binding keys, see the Zed
 // documentation: https://zed.dev/docs/key-bindings
-//
+
 // To see the default key bindings run `zed: open default keymap`
 // from the command palette.
 [
-  {
-    "context": "Workspace",
-    "bindings": {
-      // "shift shift": "file_finder::Toggle"
-      "cmd-p": [
-        "task::Spawn",
-        { "task_name": "file_finder", "reveal_target": "center" }
-      ],
-    }
-  },
   {
     "context": "Editor",
     "bindings": {
       "ctrl-t": "outline::Toggle",
       "ctrl-3": ["workspace::SendKeystrokes", "cmd-alt-e"],
-      "ctrl-1": ["workspace::SendKeystrokes", "ctrl-t down enter enter ctrl-3"],
-      "ctrl-2": ["workspace::SendKeystrokes", "ctrl-t up enter enter ctrl-3"],
-      // "j k": ["workspace::SendKeystrokes", "escape"]
+      "ctrl-1": ["workspace::SendKeystrokes", "ctrl-t down ctrl-t"],
+      "ctrl-2": ["workspace::SendKeystrokes", "ctrl-t up up"],
     }
   },
   {
+      "context": "Pane",
       "bindings": {
-          
+        "ctrl-tab": "pane::ActivateNextItem",
+        "ctrl-shift-tab": "pane::ActivatePreviousItem",
       }
+  },
+  {
+    "context": "(Editor && (edit_prediction && (showing_completions || in_leading_whitespace)))",
+    "bindings": {
+      "shift-tab": "editor::AcceptEditPrediction"
+    }
+  },
+  {
+    "context": "(Editor && edit_prediction)",
+    "bindings": {
+      "shift-tab": "editor::AcceptEditPrediction"
+    }
   }
-  
 ]
