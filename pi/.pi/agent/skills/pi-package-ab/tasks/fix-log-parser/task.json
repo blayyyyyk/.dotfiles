@@ -1,0 +1,5 @@
+{
+  "title": "Fix a log-line parser",
+  "category": "bugfix",
+  "prompt": "logparse.parse_line() returns None for many valid log lines. Its docstring describes the format it must accept. Fix it so every line that matches the documented format parses correctly, and lines that do not match still return None."
+}

@@ -1,0 +1,6 @@
+order_id,customer,amount,status
+1,Ada Lovelace,120.00,paid
+2,"Hopper, Grace",$80.50,paid
+3,Ada Lovelace,30.25,refunded
+4, Alan Turing ,"1,000.00",paid
+5,"Hopper, Grace",19.50,PAID

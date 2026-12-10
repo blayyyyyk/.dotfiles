@@ -1,0 +1,5 @@
+{
+  "title": "Write a CSV-to-JSON report script",
+  "category": "script",
+  "prompt": "Write summarize.py, a standard-library-only Python 3 script run as `python3 summarize.py INPUT.csv OUTPUT.json`. The input has the columns of data/orders.csv (order_id, customer, amount, status). Ignore rows whose status is \"refunded\" (any capitalisation). For each remaining customer, output their order count and the total of their amounts. OUTPUT.json must be a JSON array of objects {\"customer\": str, \"orders\": int, \"total\": float rounded to 2 decimals}, sorted by total descending, then customer name ascending. Customer names may contain commas (quoted CSV fields) and surrounding spaces, which must be trimmed. Amounts may have a leading \"$\" and thousands separators like \"1,250.50\"."
+}

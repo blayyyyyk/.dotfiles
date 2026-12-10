@@ -21,10 +21,10 @@ if [[ "$OS" == "Darwin" ]]; then
 elif [[ "$OS" == "Linux" ]]; then
   echo "🐧 Detected Linux"
   # Add Linux-specific setup here if needed
-  if ! command -v curl &> /dev/null; then
-      apt update;
-      apt install -y curl;
-  fi
+  # Homebrew on Linux needs these
+  SUDO=""; [[ $EUID -ne 0 ]] && SUDO="sudo"
+  $SUDO apt-get update
+  $SUDO apt-get install -y build-essential procps curl file git
 
 else
   echo "❌ Unsupported OS: $OS"

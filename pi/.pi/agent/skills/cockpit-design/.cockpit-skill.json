@@ -1,0 +1,16 @@
+{
+  "files": [
+    "SKILL.md",
+    "references/ckp.md",
+    "references/css-classes.md",
+    "references/dbq.md",
+    "references/http.md",
+    "references/kanban.md",
+    "references/notebook.md",
+    "references/panel.md",
+    "templates/dashboard.panel",
+    "templates/form.panel",
+    "templates/list-detail.panel"
+  ],
+  "version": "0.7.0"
+}

@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# tmux-run <target> <command...>   e.g. tmux-run main "make test"
+# Runs a command in a tmux pane, waits for it to finish, prints just its output,
+# and exits with the command's own status.
+set -uo pipefail
+target="$1"; shift
+tag="$$_${RANDOM}"
+lines="${TMUX_RUN_LINES:-5000}"
+deadline=$(( $(date +%s) + ${TMUX_RUN_TIMEOUT:-600} ))
+
+tmux send-keys -t "$target" \
+  "printf '%s%s\n' __STA RT_${tag}__; $*; printf '%s%s:%d\n' __EN D_${tag}__ \$?" Enter || {
+    echo "tmux-run: cannot send to target '$target'" >&2; exit 125; }
+
+pane=""; state=running
+while :; do
+  if ! pane=$(tmux capture-pane -p -S -"$lines" -t "$target" 2>/dev/null); then
+    state=gone; break
+  fi
+  case "$pane" in *"__END_${tag}__:"*) state=done; break ;; esac
+  [ "$(date +%s)" -ge "$deadline" ] && { state=timeout; break; }
+  sleep 1
+done
+
+printf '%s\n' "$pane" | awk -v s="__START_${tag}__" -v e="^__END_${tag}__:" '
+  $0 ~ ("^" s "[[:space:]]*$") { c=1; next }
+  $0 ~ e { c=0 }
+  c
+'
+
+case "$state" in
+  gone)    echo "tmux-run: pane '$target' disappeared before the command finished" >&2; exit 125 ;;
+  timeout) echo "tmux-run: timed out after ${TMUX_RUN_TIMEOUT:-600}s" >&2; exit 124 ;;
+esac
+rc=$(printf '%s\n' "$pane" | sed -n "s/^__END_${tag}__:\([0-9]*\)\$/\1/p" | tail -1)
+exit "${rc:-0}"

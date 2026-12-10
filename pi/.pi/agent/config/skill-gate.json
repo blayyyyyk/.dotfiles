@@ -1,0 +1,30 @@
+{
+  "skills": {
+    "cmux-workspace": "enabled",
+    "cmux-testing": "enabled",
+    "cmux-test-bisect": "enabled",
+    "cmux-socket-policy": "enabled",
+    "cmux-shared-behavior": "enabled",
+    "cmux-settings": "enabled",
+    "cmux-review": "enabled",
+    "cmux-release": "enabled",
+    "cmux-markdown": "enabled",
+    "cmux-localization": "enabled",
+    "cmux-ghostty": "enabled",
+    "cmux-diagnostics": "enabled",
+    "cmux-debugging": "enabled",
+    "cmux-customization": "enabled",
+    "cmux-browser": "enabled",
+    "cmux-capture": "enabled",
+    "cmux": "enabled",
+    "find-skills": "enabled",
+    "pi-lens-ast-grep": "enabled",
+    "pi-lens-lsp-navigation": "enabled",
+    "pi-lens-write-ast-grep-rule": "enabled",
+    "pi-lens-write-tree-sitter-rule": "enabled",
+    "engineering-drawing": "enabled",
+    "cmux-architecture": "enabled",
+    "cmux-keyboard-shortcuts": "enabled"
+  },
+  "projects": {}
+}

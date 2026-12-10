@@ -1,0 +1,42 @@
+{
+  "lastChangelogVersion": "1.8.0",
+  "defaultProvider": "zai",
+  "defaultModel": "glm-5.4",
+  "modelThinkingLevels": {
+    "zai/glm-5.4": "low",
+    "zai/glm-5.4-flash": "low",
+    "zai/glm-5.4-highspeed": "low",
+    "zai/glm-5.3": "low",
+    "zai/glm-5.3-flash": "low",
+    "zai/glm-5.3-highspeed": "low"
+  },
+  "editorPaddingX": 0,
+  "outputPad": 1,
+  "packages": [
+    "npm:pi-zentui",
+    "npm:@dsnbyte/pi-tools-manager",
+    "npm:@plannotator/pi-extension",
+    "npm:@estebanforge/pi-glm-tweaks",
+    "npm:pi-cmux",
+    "npm:pi-skill-gate",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:@abhishek944/pi-loop-monitor",
+    "npm:pi-compact-tools",
+    "npm:pi-diff-widget",
+    "npm:pi-lens",
+    "npm:pi-rewind",
+    "npm:pi-xcode-mcp",
+    "npm:exit-command-for-pi"
+  ],
+  "transport": "auto",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@dsnbyte/pi-tools-manager\",\"scope\":\"user\"}": "0.1.0",
+    "{\"source\":\"npm:@trevonistrevon/pi-loop\",\"scope\":\"user\"}": "0.8.3",
+    "{\"source\":\"npm:@estebanforge/pi-glm-tweaks\",\"scope\":\"user\"}": "1.8.5",
+    "{\"source\":\"npm:pi-cmux\",\"scope\":\"user\"}": "0.6.0",
+    "{\"source\":\"npm:pi-compact-tools\",\"scope\":\"user\"}": "0.18.0",
+    "{\"source\":\"npm:pi-diff-widget\",\"scope\":\"user\"}": "0.3.1",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
+  }
+}

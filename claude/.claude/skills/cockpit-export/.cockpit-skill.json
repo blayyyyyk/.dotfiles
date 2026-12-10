@@ -1,0 +1,11 @@
+{
+  "files": [
+    "SKILL.md",
+    "renderer/lib/app/cockpit/domain/entities/board_document.dart",
+    "renderer/lib/app/cockpit/domain/entities/board_markdown.dart",
+    "renderer/lib/app/cockpit/domain/services/board_svg.dart",
+    "renderer/pubspec.yaml",
+    "renderer/tool/export_canvas.dart"
+  ],
+  "version": "0.7.0"
+}

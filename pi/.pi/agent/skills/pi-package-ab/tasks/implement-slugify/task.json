@@ -1,0 +1,5 @@
+{
+  "title": "Implement slugify from its docstring",
+  "category": "implement",
+  "prompt": "Implement slugify() in text_utils.py so it does exactly what its docstring says. Use only the Python standard library."
+}

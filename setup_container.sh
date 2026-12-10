@@ -24,7 +24,6 @@ container run -it \
     cd /home/ubuntu/.dotfiles;
     /bin/bash setup_init.sh;
     
-    echo "setup brew starting";
-    # Use single quotes inside the double quotes for the sudo command
-    sudo -u ubuntu bash -c "cd ~/.dotfiles && chmod +x ./setup_brew.sh && ./setup_brew.sh && chmod +x ./setup_zsh.sh && ./setup_zsh.sh"; bash
+    echo "setup.sh starting";
+    sudo -u ubuntu bash -c "cd ~/.dotfiles && bash ./setup.sh"; bash
   '

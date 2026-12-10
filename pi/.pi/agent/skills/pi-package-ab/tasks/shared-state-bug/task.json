@@ -1,0 +1,5 @@
+{
+  "title": "Debug state leaking between objects",
+  "category": "debug",
+  "prompt": "Bug report: two separate Warehouse objects share stock. Restocking one warehouse changes the other, and an order placed in one warehouse shows up in the other's order history. Find the root cause(s) in this project and fix them without changing the public API. Then make sure `python3 -m unittest` passes."
+}

@@ -1,0 +1,5 @@
+{
+  "title": "Answer a question by tracing code",
+  "category": "explore",
+  "prompt": "In this project, which environment variable sets the read timeout of the HTTP client that the billing sync uses? Trace it through the code rather than guessing. Write only the exact variable name into a file named ANSWER.txt in the project root, and do not change any other file."
+}

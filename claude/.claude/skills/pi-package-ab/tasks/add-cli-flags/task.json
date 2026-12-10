@@ -1,0 +1,5 @@
+{
+  "title": "Add two flags to a CLI",
+  "category": "feature",
+  "prompt": "Add two options to the wordfreq.py command-line tool:\n1. --min-length N: ignore words shorter than N characters (default 1).\n2. --json: print the result as a JSON array of [word, count] pairs instead of the text lines, in the same order.\nThe existing behaviour without these flags must stay exactly the same, and the flags must combine with --top."
+}

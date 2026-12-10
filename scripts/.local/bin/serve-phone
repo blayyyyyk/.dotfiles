@@ -1,0 +1,79 @@
+#!/usr/bin/env bash
+# serve-phone: start Tailscale, restart shimmer (port 5557) and train-widget (port 5558),
+# share both on Tailscale, and verify SSH (port 22) + herdr-core for the Herdr mobile app.
+#
+#   serve-phone        ensure Tailscale & herdr-core are up, restart both apps, and check SSH (port 22)
+#   serve-phone off    stop sharing both on Tailscale and stop both apps
+#
+# shimmer:       https://<this-mac>.<tailnet>.ts.net         (log: ~/shimmer/app.log)
+# train-widget:  https://<this-mac>.<tailnet>.ts.net:8443    (log: ~/dev/train-widget/app.log)
+# Herdr mobile:  ssh <user>@<this-mac>.<tailnet>.ts.net      (port 22 via macOS Remote Login)
+set -uo pipefail
+
+SHIMMER="$HOME/shimmer"
+TRAINS="$HOME/dev/train-widget"
+PORTS=(5557 5558)
+
+stop_port() {
+  local port=$1 pids
+  pids=$(lsof -tiTCP:"$port" -sTCP:LISTEN 2>/dev/null)
+  [[ -z "$pids" ]] && { echo "Port $port: nothing running"; return; }
+  echo "Port $port: stopping $pids"
+  kill $pids 2>/dev/null
+  for _ in {1..20}; do   # up to 10 s to shut down cleanly, then force it
+    lsof -tiTCP:"$port" -sTCP:LISTEN >/dev/null 2>&1 || return
+    sleep 0.5
+  done
+  echo "Port $port: still up, forcing"
+  kill -9 $(lsof -tiTCP:"$port" -sTCP:LISTEN 2>/dev/null) 2>/dev/null
+}
+
+for p in "${PORTS[@]}"; do stop_port "$p"; done
+
+ensure_tailscale() {
+  if ! pgrep -x Tailscale >/dev/null 2>&1; then
+    echo "Starting Tailscale.app…"
+    open -a Tailscale
+    for _ in {1..20}; do
+      tailscale status >/dev/null 2>&1 && break
+      sleep 0.5
+    done
+  fi
+  if ! tailscale status >/dev/null 2>&1; then
+    echo "Connecting Tailscale…"
+    tailscale up
+  fi
+}
+
+if [[ "${1:-}" == "off" ]]; then
+  "$SHIMMER/serve-phone.sh" off
+  "$TRAINS/serve-phone.sh" off
+  exit 0
+fi
+
+ensure_tailscale
+
+if command -v hc >/dev/null 2>&1 && ! hc server status >/dev/null 2>&1; then
+  echo "Starting herdr-core…"
+  hc server start >/dev/null 2>&1 || true
+fi
+
+echo
+echo "── shimmer ──"
+"$SHIMMER/serve-phone.sh" || echo "shimmer didn't start: see $SHIMMER/app.log"
+echo
+echo "── train-widget ──"
+"$TRAINS/serve-phone.sh" || echo "train-widget didn't start: see $TRAINS/app.log"
+echo
+for p in "${PORTS[@]}"; do
+  if lsof -nP -iTCP:"$p" -sTCP:LISTEN >/dev/null 2>&1; then echo "✓ port $p up"; else echo "✗ port $p not listening"; fi
+done
+if nc -z 127.0.0.1 22 >/dev/null 2>&1; then
+  ts_ip=$(tailscale ip -4 2>/dev/null | head -n1)
+  echo "✓ SSH (port 22) up${ts_ip:+ — Herdr mobile can connect to $USER@$ts_ip}"
+else
+  echo "✗ SSH (port 22) closed — enable System Settings → General → Sharing → Remote Login for Herdr mobile"
+fi
+if command -v hc >/dev/null 2>&1; then
+  if hc server status >/dev/null 2>&1; then echo "✓ herdr-core running"; else echo "✗ herdr-core not running"; fi
+fi

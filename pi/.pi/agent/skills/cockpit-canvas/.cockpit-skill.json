@@ -1,0 +1,9 @@
+{
+  "files": [
+    "SKILL.md",
+    "references/board.md",
+    "templates/approval.canvas",
+    "templates/swimlanes.canvas"
+  ],
+  "version": "0.7.0"
+}

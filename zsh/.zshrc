@@ -3,6 +3,13 @@ function title {
     echo -ne "\033]0;"$*"\007"
 }
 
+# Put Homebrew on PATH for non-login shells (Linux terminals skip .zprofile)
+if ! command -v brew &>/dev/null; then
+  for b in /opt/homebrew/bin/brew /usr/local/bin/brew /home/linuxbrew/.linuxbrew/bin/brew; do
+    [[ -x $b ]] && { eval "$($b shellenv)"; break; }
+  done
+fi
+
 alias bmoody25='ssh bmoody25@users.cs.umb.edu'
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
@@ -152,8 +159,6 @@ unset __conda_setup
 
 export PATH="$PATH:$HOME/.local/bin"
 
-eval "$(zoxide init zsh --cmd cd)"
-
 # Set up fzf key bindings and fuzzy completion
 source <(fzf --zsh)
 
@@ -178,5 +183,5 @@ activate() {
     fi
 }
 
-# Added by Antigravity CLI installer
-export PATH="/Users/blakemoody/.local/bin:$PATH"
+# zoxide must stay last: add PATH changes above this line
+eval "$(zoxide init zsh --cmd cd)"

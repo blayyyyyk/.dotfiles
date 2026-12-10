@@ -1,0 +1,5 @@
+{
+  "title": "Fix two off-by-one bugs in pagination",
+  "category": "bugfix",
+  "prompt": "Users report two problems with pagination.py: the first page of results is never shown (page 1 shows the second page's items), and page_count drops the last partial page. Fix both bugs. Keep the function signatures."
+}

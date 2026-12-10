@@ -1,0 +1,405 @@
+{
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed"
+  ],
+  "skills": {
+    "agent-browser": {
+      "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
+      "installedAt": "2026-11-23T03:14:42.514Z",
+      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "updatedAt": "2026-11-23T03:14:42.514Z"
+    },
+    "cad": {
+      "commit": "bc9d27d8b271c797c9d3d3ede56ddbca1eb0cd24",
+      "installedAt": "2026-11-30T19:32:51.666Z",
+      "skillFolderHash": "b90f0bedc632b7d3bc8888ea0aee6e04c336f3bf",
+      "skillPath": "skills/cad/SKILL.md",
+      "source": "earthtojake/text-to-cad",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/earthtojake/text-to-cad.git",
+      "updatedAt": "2026-11-30T19:32:51.666Z"
+    },
+    "cmux": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.419Z",
+      "skillFolderHash": "f458a8f5b7fc2ff390f0bef6d1a904d63e22e284",
+      "skillPath": "skills/cmux/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.419Z"
+    },
+    "cmux-architecture": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.424Z",
+      "skillFolderHash": "ba73066f62a9290bc8af68f717b0b1960cd9c1b0",
+      "skillPath": "skills/cmux-architecture/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.424Z"
+    },
+    "cmux-backend": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.425Z",
+      "skillFolderHash": "c1280a9baeaedb2c125674a050d4d69bb6e98917",
+      "skillPath": "skills/cmux-backend/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.425Z"
+    },
+    "cmux-billing": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.426Z",
+      "skillFolderHash": "c5a5e3f6a20ff7eb44b8d50fac00bb8e851f4a2d",
+      "skillPath": "skills/cmux-billing/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.426Z"
+    },
+    "cmux-browser": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.427Z",
+      "skillFolderHash": "ad81807874db814c4de45c1d2575b17c4763ab15",
+      "skillPath": "skills/cmux-browser/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.427Z"
+    },
+    "cmux-capture": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.429Z",
+      "skillFolderHash": "0b368a237ba1e971a12a9674fdd0bc8f9f89f062",
+      "skillPath": "skills/cmux-capture/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.429Z"
+    },
+    "cmux-cloud-vm": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.430Z",
+      "skillFolderHash": "1fe427328b8d00429cc2471290832a894a2c3f86",
+      "skillPath": "skills/cmux-cloud-vm/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.430Z"
+    },
+    "cmux-cua": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.431Z",
+      "skillFolderHash": "d8a50bca39b8d590fade0c6be08ad424f2acfd5b",
+      "skillPath": "skills/cmux-cua/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.431Z"
+    },
+    "cmux-custom-sidebar": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.432Z",
+      "skillFolderHash": "4979058e118f0def13588f83b07c52d0dcd01f17",
+      "skillPath": "skills/cmux-custom-sidebar/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.432Z"
+    },
+    "cmux-customization": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.433Z",
+      "skillFolderHash": "5f81db780b62dbdc2b31ec65e662badc03e7276b",
+      "skillPath": "skills/cmux-customization/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.433Z"
+    },
+    "cmux-debugging": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.434Z",
+      "skillFolderHash": "aa07981132ba9b40f23e30ce10d43e6ca8f838b3",
+      "skillPath": "skills/cmux-debugging/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.434Z"
+    },
+    "cmux-dev-workflow": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.435Z",
+      "skillFolderHash": "eff17012f9b35dd115d3bfe583ec9a94e84f731f",
+      "skillPath": "skills/cmux-dev-workflow/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.435Z"
+    },
+    "cmux-diagnostics": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.436Z",
+      "skillFolderHash": "d418a30cf7582d7b7f4ff9202e0493174a57eced",
+      "skillPath": "skills/cmux-diagnostics/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.436Z"
+    },
+    "cmux-ghostty": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.437Z",
+      "skillFolderHash": "d20a327215f542564b72851fe7f5c5be0f7ce236",
+      "skillPath": "skills/cmux-ghostty/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.437Z"
+    },
+    "cmux-keyboard-shortcuts": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.437Z",
+      "skillFolderHash": "f1e69f3fd3b3cf2b11c6a0a91a50a74300e2f90b",
+      "skillPath": "skills/cmux-keyboard-shortcuts/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.437Z"
+    },
+    "cmux-localization": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.438Z",
+      "skillFolderHash": "41824924c9a39e137f912f98088405adde8eea4f",
+      "skillPath": "skills/cmux-localization/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.438Z"
+    },
+    "cmux-markdown": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.439Z",
+      "skillFolderHash": "a8e4b5c4aeea3fb054b3190a9f02a1f28ab53467",
+      "skillPath": "skills/cmux-markdown/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.439Z"
+    },
+    "cmux-release": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.440Z",
+      "skillFolderHash": "633150305e42fabc963650b58f378dd4f6ad8b93",
+      "skillPath": "skills/cmux-release/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.440Z"
+    },
+    "cmux-review": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.441Z",
+      "skillFolderHash": "7a7b37b7568ed9144353f36730c800bb08a6f40d",
+      "skillPath": "skills/cmux-review/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.441Z"
+    },
+    "cmux-settings": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.441Z",
+      "skillFolderHash": "e51fa90f4af2ff2316a448bbf213cebad5d42b4c",
+      "skillPath": "skills/cmux-settings/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.441Z"
+    },
+    "cmux-shared-behavior": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.442Z",
+      "skillFolderHash": "c8352699e3594dacf19a40330a596f2898a99afd",
+      "skillPath": "skills/cmux-shared-behavior/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.442Z"
+    },
+    "cmux-socket-policy": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.443Z",
+      "skillFolderHash": "baeb354e8c56036a904aeb953339690ebcaa25c4",
+      "skillPath": "skills/cmux-socket-policy/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.443Z"
+    },
+    "cmux-test-bisect": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.444Z",
+      "skillFolderHash": "ff2e090208fbb9221dfcb413504c54ae80ac4579",
+      "skillPath": "skills/cmux-test-bisect/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.444Z"
+    },
+    "cmux-testing": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.444Z",
+      "skillFolderHash": "e1fba584f4e5e9df0a44fb7ec54e5b07e6ad650a",
+      "skillPath": "skills/cmux-testing/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.444Z"
+    },
+    "cmux-workspace": {
+      "commit": "e6532db0ba18a1a8957ca0bf218602e8c5f7e175",
+      "installedAt": "2026-12-08T21:31:17.445Z",
+      "skillFolderHash": "ae86b33a503a1da417e8560c194679012f0546b3",
+      "skillPath": "skills/cmux-workspace/SKILL.md",
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "updatedAt": "2026-12-08T21:31:17.445Z"
+    },
+    "engineering-drawing": {
+      "commit": "bc9d27d8b271c797c9d3d3ede56ddbca1eb0cd24",
+      "installedAt": "2026-11-30T19:32:51.668Z",
+      "skillFolderHash": "c51bac71c31ade837e9a4eae026a44f5f6209fa7",
+      "skillPath": "skills/engineering-drawing/SKILL.md",
+      "source": "earthtojake/text-to-cad",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/earthtojake/text-to-cad.git",
+      "updatedAt": "2026-11-30T19:32:51.668Z"
+    },
+    "fea": {
+      "commit": "bc9d27d8b271c797c9d3d3ede56ddbca1eb0cd24",
+      "installedAt": "2026-11-30T19:32:51.669Z",
+      "skillFolderHash": "7297c6e14b73c1599071ea4d5bf17d1e67ba1d1b",
+      "skillPath": "skills/fea/SKILL.md",
+      "source": "earthtojake/text-to-cad",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/earthtojake/text-to-cad.git",
+      "updatedAt": "2026-11-30T19:32:51.669Z"
+    },
+    "find-skills": {
+      "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
+      "installedAt": "2026-11-23T02:40:59.788Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-11-23T02:40:59.788Z"
+    },
+    "herdr": {
+      "commit": "e8d7d9705a7a2c89cef4dd42079379f05685af87",
+      "installedAt": "2026-11-23T02:40:55.821Z",
+      "skillFolderHash": "2be0d86d481d1bb29c62e11ef37b78d27d01b478",
+      "skillPath": "skills/herdr/SKILL.md",
+      "source": "herdrdev/herdr",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/herdrdev/herdr.git",
+      "updatedAt": "2026-11-23T02:40:55.821Z"
+    },
+    "humanize-writing": {
+      "commit": "024aa193966341e0706e96f0277f914092bed2c7",
+      "installedAt": "2026-12-01T01:23:13.019Z",
+      "skillFolderHash": "024aa193966341e0706e96f0277f914092bed2c7",
+      "skillPath": "SKILL.md",
+      "source": "shir-danishyar/humanize",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/shir-danishyar/humanize.git",
+      "updatedAt": "2026-12-01T01:23:13.019Z"
+    },
+    "pcb": {
+      "commit": "bc9d27d8b271c797c9d3d3ede56ddbca1eb0cd24",
+      "installedAt": "2026-11-30T19:32:51.670Z",
+      "skillFolderHash": "db08885dad5332aebe057dff54bbc44f29985a3f",
+      "skillPath": "skills/pcb/SKILL.md",
+      "source": "earthtojake/text-to-cad",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/earthtojake/text-to-cad.git",
+      "updatedAt": "2026-11-30T19:32:51.670Z"
+    },
+    "print3d": {
+      "commit": "bc9d27d8b271c797c9d3d3ede56ddbca1eb0cd24",
+      "installedAt": "2026-11-30T19:32:51.670Z",
+      "skillFolderHash": "42adb2f75f5ea58796ac65eb97f3891139c4f2ef",
+      "skillPath": "skills/print3d/SKILL.md",
+      "source": "earthtojake/text-to-cad",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/earthtojake/text-to-cad.git",
+      "updatedAt": "2026-11-30T19:32:51.670Z"
+    },
+    "render": {
+      "commit": "bc9d27d8b271c797c9d3d3ede56ddbca1eb0cd24",
+      "installedAt": "2026-11-30T19:32:51.671Z",
+      "skillFolderHash": "6b2734f33dbe3c9759e3e22f66f847b3e464d934",
+      "skillPath": "skills/render/SKILL.md",
+      "source": "earthtojake/text-to-cad",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/earthtojake/text-to-cad.git",
+      "updatedAt": "2026-11-30T19:32:51.671Z"
+    },
+    "robot-simulation": {
+      "commit": "bc9d27d8b271c797c9d3d3ede56ddbca1eb0cd24",
+      "installedAt": "2026-11-30T19:32:51.672Z",
+      "skillFolderHash": "71766d8357232868f344d1c1b9ca788182dbd9de",
+      "skillPath": "skills/robot-simulation/SKILL.md",
+      "source": "earthtojake/text-to-cad",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/earthtojake/text-to-cad.git",
+      "updatedAt": "2026-11-30T19:32:51.672Z"
+    },
+    "sendcutsend": {
+      "commit": "bc9d27d8b271c797c9d3d3ede56ddbca1eb0cd24",
+      "installedAt": "2026-11-30T19:32:51.672Z",
+      "skillFolderHash": "81640428d40dcb8a9074483225e8bff90109ce87",
+      "skillPath": "skills/sendcutsend/SKILL.md",
+      "source": "earthtojake/text-to-cad",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/earthtojake/text-to-cad.git",
+      "updatedAt": "2026-11-30T19:32:51.672Z"
+    },
+    "writing-for-agents": {
+      "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "installedAt": "2026-12-10T03:53:03.259Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-10T03:59:13.233Z"
+    }
+  },
+  "version": 3
+}

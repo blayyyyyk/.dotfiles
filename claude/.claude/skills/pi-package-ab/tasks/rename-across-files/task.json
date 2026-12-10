@@ -1,0 +1,5 @@
+{
+  "title": "Rename a function across a package",
+  "category": "refactor",
+  "prompt": "In the shop package, rename the function calc_total to compute_order_total everywhere it is defined, imported, called or mentioned (code, tests, docstrings and README). Do not leave an alias or wrapper under the old name. Behaviour must not change, and the tests in tests/ must still pass with `python3 -m unittest discover -s tests`."
+}

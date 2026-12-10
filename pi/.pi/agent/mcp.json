@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "google-services": {
+      "command": "/Users/blakemoody/.local/bin/pi-google-services",
+      "args": [
+        "serve"
+      ],
+      "enabled": false
+    }
+  }
+}

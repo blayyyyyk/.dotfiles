@@ -5,3 +5,7 @@
 vscode/.vscode
 config/.config/zed/prompts/
 config/.config/zed/conversations/
+__pycache__/
+*.pyc
+*.lock
+claude/.claude/settings.local.json

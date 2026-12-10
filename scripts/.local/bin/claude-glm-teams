@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# claude-glm-teams — run claude-glm (GLM via Z.ai) inside cmux agent-teams mode.
+# Same key lookup + env as claude-glm, but launches through `cmux claude-teams`
+# so cmux's teams integration (shim, TMUX env, wrapper) is applied.
+set -euo pipefail
+
+# --- API key lookup: env -> macOS keychain -> file (same as claude-glm) ---
+key="${ZAI_API_KEY:-}"
+if [[ -z "$key" ]]; then
+  key="$(security find-generic-password -s zai-api-key -w 2>/dev/null || true)"
+fi
+if [[ -z "$key" && -r "$HOME/.config/claude-glm/key" ]]; then
+  key="$(head -1 "$HOME/.config/claude-glm/key" | tr -d '[:space:]')"
+fi
+if [[ -z "$key" ]]; then
+  echo "claude-glm-teams: no Z.ai API key found." >&2
+  echo "Set ZAI_API_KEY, or run: security add-generic-password -s zai-api-key -w <key>" >&2
+  echo "or put it in ~/.config/claude-glm/key" >&2
+  exit 1
+fi
+
+export ANTHROPIC_BASE_URL="https://api.z.ai/api/anthropic"
+export ANTHROPIC_AUTH_TOKEN="$key"
+export ANTHROPIC_MODEL="${GLM_MODEL:-glm-5.3}"
+export ANTHROPIC_SMALL_FAST_MODEL="${GLM_SMALL_MODEL:-glm-5.3-flash}"
+
+exec cmux claude-teams "$@"
